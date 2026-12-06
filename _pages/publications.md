@@ -32,7 +32,7 @@ _styles: >
 
 <li><strong>Social Connection and IT Investment Decision</strong> (with Mingying Cheng, Yiwei Fang, and Iftekhar Hasan). Under Review at <strong><em>Journal of Financial and Quantitative Analysis</em></strong>.</li>
 
-<li><strong>A Double-Edged Sword: ESG-Linked Pay and Post-Incident ESG Rating Reassessment</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Banking and Finance</em></strong>.</li>
+<li><strong>A Double-Edged Sword: ESG-Linked Pay and Post-Incident ESG Rating Reassessment</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Accounting and Public Policy</em></strong>.</li>
 
 <li><strong>CEO Network Centrality and Greenwashing</strong> (with Mohamad Mazboudi). Working Paper.</li>
 
