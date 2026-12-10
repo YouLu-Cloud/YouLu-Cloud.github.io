@@ -34,13 +34,13 @@ _styles: >
 
 <li><strong>A Double-Edged Sword: ESG-Linked Pay and Post-Incident ESG Rating Reassessment</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Accounting and Public Policy</em></strong>.</li>
 
-<li><strong>CEO Network Centrality and Greenwashing</strong> (with Mohamad Mazboudi). Working Paper.</li>
+<li><strong>Borrow Short, Lend Less? Central Bank Digital Currency and Interfirm Credit</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Under Review at <strong><em>Review of Finance</em></strong>.</li>
+
+<li><strong>CEO Network Centrality and Greenwashing</strong> (with Mohamad Mazboudi). Under Review at <strong><em>Contemporary Accounting Research</em></strong>.</li>
+
+<li><strong>Comply-or-Explain Regulation and Audit Fee</strong> (with Qingyan Zhang). Under Review at <strong><em>Contemporary Accounting Research</em></strong>.</li>
 
 <li><strong>Green Shield Action: Biodiversity Conservation and Banking Risk Response</strong> (with Yongbin Lv and Yichen Guo). Working Paper.</li>
-
-<li><strong>Comply-or-Explain Regulation and Audit Fee</strong> (with Qingyan Zhang). Working Paper.</li>
-
-<li><strong>Central Bank Digital Currency and Trade Credit Supply: Evidence from China's e-CNY Pilot</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Working Paper.</li>
 
 </ol>
 
