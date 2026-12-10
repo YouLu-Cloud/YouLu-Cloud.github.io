@@ -36,9 +36,9 @@ _styles: >
 
 <li><strong>Borrow Short, Lend Less? Central Bank Digital Currency and Interfirm Credit</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Under Review at <strong><em>Review of Finance</em></strong>.</li>
 
-<li><strong>CEO Network Centrality and Greenwashing</strong> (with Mohamad Mazboudi). Under Review at <strong><em>Contemporary Accounting Research</em></strong>.</li>
-
 <li><strong>Comply-or-Explain Regulation and Audit Fee</strong> (with Qingyan Zhang). Under Review at <strong><em>Contemporary Accounting Research</em></strong>.</li>
+
+<li><strong>CEO Network Centrality and Greenwashing</strong> (with Mohamad Mazboudi). Working Paper.</li>
 
 <li><strong>Green Shield Action: Biodiversity Conservation and Banking Risk Response</strong> (with Yongbin Lv and Yichen Guo). Working Paper.</li>
 
