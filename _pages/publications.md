@@ -32,7 +32,7 @@ _styles: >
 
 <li><strong>Social Connection and IT Investment Decision</strong> (with Mingying Cheng, Yiwei Fang, and Iftekhar Hasan). Under Review at <strong><em>Journal of Financial and Quantitative Analysis</em></strong>.</li>
 
-<li><strong>A Double-Edged Sword: ESG-Linked Pay and Post-Incident ESG Rating Reassessment</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Accounting and Public Policy</em></strong>.</li>
+<li><strong>Buffer or Exposure? ESG-Linked Executive Pay and ESG Ratings after ESG Incidents</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Accounting and Public Policy</em></strong>.</li>
 
 <li><strong>Borrow Short, Lend Less? Central Bank Digital Currency and Interfirm Credit</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Under Review at <strong><em>Review of Finance</em></strong>.</li>
 
