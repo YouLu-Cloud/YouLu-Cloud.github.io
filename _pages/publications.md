@@ -28,7 +28,7 @@ _styles: >
 
 <li><strong>数据监管与企业人工智能创新：基于相对数据优势的视角</strong>（与邓天虎、方一蔚、朱子轩合作）。R&amp;R at <strong>《管理科学学报》</strong>。</li>
 
-<li><strong>Beyond the Breach Victim: How Cybersecurity Incidents Shape IT Investment Across Geographies and Firms</strong> (with Yiwei Fang, Iftekhar Hasan, and Xin Luo). Under Review at <strong><em>Production and Operations Management</em></strong>.</li>
+<li><strong>Vicarious Learning from Operational Failures: Local Data Breaches and Proactive IT Investment</strong> (with Yiwei Fang, Iftekhar Hasan, and Xin Luo). Under Review at <strong><em>Production and Operations Management</em></strong>.</li>
 
 <li><strong>Social Connection and IT Investment Decision</strong> (with Mingying Cheng, Yiwei Fang, and Iftekhar Hasan). Under Review at <strong><em>Journal of Financial and Quantitative Analysis</em></strong>.</li>
 
