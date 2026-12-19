@@ -34,7 +34,7 @@ _styles: >
 
 <li><strong>Buffer or Exposure? ESG-Linked Executive Pay and ESG Ratings after ESG Incidents</strong> (with Lei Fan and Amina Kamar). Under Review at <strong><em>Journal of Accounting and Public Policy</em></strong>.</li>
 
-<li><strong>Borrow Short, Lend Less? Central Bank Digital Currency and Interfirm Credit</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Under Review at <strong><em>Review of Finance</em></strong>.</li>
+<li><strong>Borrow Short, Lend Less? Central Bank Digital Currency and Interfirm Credit</strong> (with Lanlan Liu, Yaowen Hu, and Xiyang Li). Under Review at <strong><em>Journal of Financial and Quantitative Analysis</em></strong>.</li>
 
 <li><strong>Comply-or-Explain Regulation and Audit Fee</strong> (with Qingyan Zhang). Under Review at <strong><em>Contemporary Accounting Research</em></strong>.</li>
 
